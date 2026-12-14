@@ -5,8 +5,8 @@ const footerGroups = [
   {
     title: 'GET IN TOUCH',
     links: [
-      { label: 'Whatsapp : +91 9606081463', to: 'https://wa.me/919606081463' },
-      { label: 'Shop : +91 87695 35370', to: 'tel:+918769535370' },
+      { label: 'Whatsapp : +91 93520 03535', to: 'https://wa.me/919352003535' },
+      { label: 'Shop : +91 93520 03535', to: 'tel:+919352003535' },
       { label: 'Support: Shoeniverseajmer@gmail.com', to: 'mailto:Shoeniverseajmer@gmail.com' },
       { label: 'Location', to: 'https://share.google/OOVcmFGjCleX7fN9A' },
       { label: 'Instagram', to: 'https://www.instagram.com/theuniverseof.shoes?igsh=MW9mczIxMXZ5NjFpNQ%3D%3D' }
@@ -45,14 +45,17 @@ export function UserFooter() {
               <span className="cosmic-glow-text text-4xl font-black tracking-[0.08em]">Shoeniverse</span>
             </Link>
             <p className="mt-4 max-w-sm text-sm font-bold leading-7 text-white/60">
-              Homegrown sneaker energy, bold colorways, quick drops, and pairs built for the daily rotation.
+              A Unit of JANVI MOTWANI Your Ultimate Business Shoeniverse Shoe store in Ajmer, Rajasthan
             </p>
             <div className="mt-6 grid gap-3 text-sm font-bold text-white/62">
-              <a href="https://share.google/OOVcmFGjCleX7fN9A" target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 transition hover:text-white">
-                <MapPin className="h-4 w-4 text-cyan-200" /> Location
+              <a href="https://share.google/OOVcmFGjCleX7fN9A" target="_blank" rel="noreferrer" className="inline-flex max-w-sm items-start gap-2 leading-6 transition hover:text-white">
+                <MapPin className="mt-1 h-4 w-4 shrink-0 text-cyan-200" />
+                <span>
+                  P.NO.K-10 NEW 14 OLD, SHOP NO. C, A.M.C. NO. 01/884 NEW 01/306-A OLD, Gaurav Path, christian ganj, christian ganj, Ajmer, Ajmer, Rajasthan, 305004
+                </span>
               </a>
-              <a href="tel:+918769535370" className="inline-flex items-center gap-2 transition hover:text-white">
-                <MessageCircle className="h-4 w-4 text-cyan-200" /> +91 87695 35370
+              <a href="tel:+919352003535" className="inline-flex items-center gap-2 transition hover:text-white">
+                <MessageCircle className="h-4 w-4 text-cyan-200" /> +91 93520 03535
               </a>
               <a href="mailto:Shoeniverseajmer@gmail.com" className="inline-flex items-center gap-2 transition hover:text-white">
                 <Mail className="h-4 w-4 text-cyan-200" /> Shoeniverseajmer@gmail.com
@@ -65,7 +68,7 @@ export function UserFooter() {
               >
                 <Instagram className="h-4 w-4 text-cyan-200" /> Instagram
               </a>
-              <a href="https://wa.me/919606081463" target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 transition hover:text-white">
+              <a href="https://wa.me/919352003535" target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 transition hover:text-white">
                 <MessageCircle className="h-4 w-4 text-cyan-200" /> Track your order on WhatsApp
               </a>
             </div>
@@ -98,7 +101,7 @@ export function UserFooter() {
           </div>
         </div>
         <div className="mt-10 flex flex-wrap items-center justify-between gap-4 border-t border-white/10 pt-6 text-xs font-bold text-white/45">
-          <span>© {new Date().getFullYear()} Grails Marketing Private Limited. All Rights Reserved.</span>
+          <span>© {new Date().getFullYear()} Shoeniverse, A Unit of JANVI MOTWANI. All Rights Reserved.</span>
           <a
             href="https://www.instagram.com/theuniverseof.shoes?igsh=MW9mczIxMXZ5NjFpNQ%3D%3D"
             target="_blank"

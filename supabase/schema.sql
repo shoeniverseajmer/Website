@@ -112,7 +112,7 @@ create table public.store_settings (
 );
 
 insert into public.store_settings (delivery_enabled, pickup_enabled, cod_enabled, delivery_charge, pickup_address)
-values (true, true, true, 99, 'SoleLux Studio, MG Road, Bengaluru, Karnataka');
+values (true, true, true, 99, 'P.NO.K-10 NEW 14 OLD, SHOP NO. C, A.M.C. NO. 01/884 NEW 01/306-A OLD, Gaurav Path, christian ganj, christian ganj, Ajmer, Ajmer, Rajasthan, 305004');
 
 insert into public.categories (name, slug)
 values ('Men', 'men'), ('Women', 'women'), ('Kids', 'kids'), ('Accessories', 'accessories')

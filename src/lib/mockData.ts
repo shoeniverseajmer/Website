@@ -252,7 +252,7 @@ export const mockSettings: StoreSettings = {
   pickup_enabled: true,
   cod_enabled: true,
   delivery_charge: 99,
-  pickup_address: 'Comet Studio, Koramangala, Bengaluru, Karnataka'
+  pickup_address: 'P.NO.K-10 NEW 14 OLD, SHOP NO. C, A.M.C. NO. 01/884 NEW 01/306-A OLD, Gaurav Path, christian ganj, christian ganj, Ajmer, Ajmer, Rajasthan, 305004'
 };
 
 export const mockOrders: Order[] = [
