@@ -1,8 +1,8 @@
 import type { Request, Response } from 'express';
-import { getProductBySlug, listCategories, listProducts } from '../services/productService';
-import { asyncHandler } from '../utils/asyncHandler';
-import { notFound } from '../utils/apiError';
-import { ok } from '../utils/apiResponse';
+import { getProductBySlug, listCategories, listProducts } from '../services/productService.js';
+import { asyncHandler } from '../utils/asyncHandler.js';
+import { notFound } from '../utils/apiError.js';
+import { ok } from '../utils/apiResponse.js';
 
 export const productsIndex = asyncHandler(async (request: Request, response: Response) => {
   ok(response, await listProducts(request.query));

@@ -1,6 +1,6 @@
 import type { NextFunction, Request, Response } from 'express';
-import { supabaseAdmin } from '../config/supabase';
-import { ApiError } from '../utils/apiError';
+import { supabaseAdmin } from '../config/supabase.js';
+import { ApiError } from '../utils/apiError.js';
 
 export interface AuthedRequest extends Request {
   user?: {

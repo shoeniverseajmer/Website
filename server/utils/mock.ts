@@ -1,4 +1,4 @@
-import { mockCategories, mockOrders, mockProducts, mockSettings } from '../../src/lib/mockData';
+import { mockCategories, mockOrders, mockProducts, mockSettings } from '../../src/lib/mockData.js';
 
 export const mockDb = {
   products: [...mockProducts],

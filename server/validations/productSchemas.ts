@@ -1,5 +1,5 @@
 import { z } from 'zod';
-import { booleanQuery } from './commonSchemas';
+import { booleanQuery } from './commonSchemas.js';
 
 export const productListQuerySchema = z.object({
   search: z.string().optional(),

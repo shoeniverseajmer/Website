@@ -1,8 +1,8 @@
 import { Router } from 'express';
-import { categoriesIndex, productsIndex, productsShow } from '../controllers/productController';
-import { validate } from '../middleware/validate';
-import { slugParamSchema } from '../validations/commonSchemas';
-import { productListQuerySchema } from '../validations/productSchemas';
+import { categoriesIndex, productsIndex, productsShow } from '../controllers/productController.js';
+import { validate } from '../middleware/validate.js';
+import { slugParamSchema } from '../validations/commonSchemas.js';
+import { productListQuerySchema } from '../validations/productSchemas.js';
 
 export const productRoutes = Router();
 

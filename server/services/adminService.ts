@@ -1,8 +1,8 @@
-import { supabaseAdmin } from '../config/supabase';
-import { env } from '../config/env';
-import { mockDb } from '../utils/mock';
-import { ApiError, notFound } from '../utils/apiError';
-import type { Category, Product, StoreSettings } from '../../src/types';
+import { supabaseAdmin } from '../config/supabase.js';
+import { env } from '../config/env.js';
+import { mockDb } from '../utils/mock.js';
+import { ApiError, notFound } from '../utils/apiError.js';
+import type { Category, Product, StoreSettings } from '../../src/types/index.js';
 
 type UploadInput = {
   filename: string;

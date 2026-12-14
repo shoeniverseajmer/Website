@@ -1,12 +1,12 @@
 import express from 'express';
 import cors from 'cors';
 import morgan from 'morgan';
-import { env } from './config/env';
-import { productRoutes } from './routes/productRoutes';
-import { orderRoutes } from './routes/orderRoutes';
-import { adminRoutes } from './routes/adminRoutes';
-import { settingsRoutes } from './routes/settingsRoutes';
-import { errorHandler } from './middleware/errorHandler';
+import { env } from './config/env.js';
+import { productRoutes } from './routes/productRoutes.js';
+import { orderRoutes } from './routes/orderRoutes.js';
+import { adminRoutes } from './routes/adminRoutes.js';
+import { settingsRoutes } from './routes/settingsRoutes.js';
+import { errorHandler } from './middleware/errorHandler.js';
 
 export function createApp() {
   const app = express();

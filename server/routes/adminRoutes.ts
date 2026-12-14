@@ -11,13 +11,13 @@ import {
   adminUploadImages,
   settingsShow,
   settingsUpdate
-} from '../controllers/adminController';
-import { requireAdmin, requireAuth } from '../middleware/auth';
-import { validate } from '../middleware/validate';
-import { idParamSchema } from '../validations/commonSchemas';
-import { categoryCreateSchema, imageUploadSchema, productUpsertSchema } from '../validations/productSchemas';
-import { updateOrderStatusSchema } from '../validations/orderSchemas';
-import { settingsUpdateSchema } from '../validations/settingsSchemas';
+} from '../controllers/adminController.js';
+import { requireAdmin, requireAuth } from '../middleware/auth.js';
+import { validate } from '../middleware/validate.js';
+import { idParamSchema } from '../validations/commonSchemas.js';
+import { categoryCreateSchema, imageUploadSchema, productUpsertSchema } from '../validations/productSchemas.js';
+import { updateOrderStatusSchema } from '../validations/orderSchemas.js';
+import { settingsUpdateSchema } from '../validations/settingsSchemas.js';
 
 export const adminRoutes = Router();
 

@@ -1,5 +1,5 @@
 import { Router } from 'express';
-import { settingsShow } from '../controllers/adminController';
+import { settingsShow } from '../controllers/adminController.js';
 
 export const settingsRoutes = Router();
 

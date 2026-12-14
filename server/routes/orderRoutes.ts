@@ -1,8 +1,8 @@
 import { Router } from 'express';
-import { ordersCreate, ordersIndex } from '../controllers/orderController';
-import { requireAuth } from '../middleware/auth';
-import { validate } from '../middleware/validate';
-import { createOrderSchema } from '../validations/orderSchemas';
+import { ordersCreate, ordersIndex } from '../controllers/orderController.js';
+import { requireAuth } from '../middleware/auth.js';
+import { validate } from '../middleware/validate.js';
+import { createOrderSchema } from '../validations/orderSchemas.js';
 
 export const orderRoutes = Router();
 

@@ -1,9 +1,9 @@
 import type { Request, Response } from 'express';
-import { createCategory, adminProducts, deleteCategory, deleteProduct, getSettings, saveSettings, upsertProduct, uploadProductImages } from '../services/adminService';
-import { listCategories } from '../services/productService';
-import { listOrders, updateOrderStatus } from '../services/orderService';
-import { asyncHandler } from '../utils/asyncHandler';
-import { created, noContent, ok } from '../utils/apiResponse';
+import { createCategory, adminProducts, deleteCategory, deleteProduct, getSettings, saveSettings, upsertProduct, uploadProductImages } from '../services/adminService.js';
+import { listCategories } from '../services/productService.js';
+import { listOrders, updateOrderStatus } from '../services/orderService.js';
+import { asyncHandler } from '../utils/asyncHandler.js';
+import { created, noContent, ok } from '../utils/apiResponse.js';
 
 export const adminProductsIndex = asyncHandler(async (_request: Request, response: Response) => {
   ok(response, await adminProducts());

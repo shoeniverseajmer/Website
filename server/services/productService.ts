@@ -1,6 +1,6 @@
-import { supabaseAdmin } from '../config/supabase';
-import { mockDb } from '../utils/mock';
-import type { ProductFilters } from '../../src/types';
+import { supabaseAdmin } from '../config/supabase.js';
+import { mockDb } from '../utils/mock.js';
+import type { ProductFilters } from '../../src/types/index.js';
 
 export async function listProducts(query: ProductFilters) {
   if (!supabaseAdmin) {

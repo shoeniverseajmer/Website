@@ -1,5 +1,5 @@
 import type { ErrorRequestHandler } from 'express';
-import { ApiError } from '../utils/apiError';
+import { ApiError } from '../utils/apiError.js';
 
 // Map raw Postgres/Supabase error codes (SQLSTATE) to clear, human messages so the
 // admin UI never shows technical text like "duplicate key value violates unique

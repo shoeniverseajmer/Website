@@ -1,10 +1,10 @@
-import { supabaseAdmin } from '../config/supabase';
-import { mockDb } from '../utils/mock';
-import type { AuthedRequest } from '../middleware/auth';
-import { notFound } from '../utils/apiError';
-import type { OrderStatus } from '../../src/types';
+import { supabaseAdmin } from '../config/supabase.js';
+import { mockDb } from '../utils/mock.js';
+import type { AuthedRequest } from '../middleware/auth.js';
+import { notFound } from '../utils/apiError.js';
+import type { OrderStatus } from '../../src/types/index.js';
 import type { z } from 'zod';
-import type { createOrderSchema } from '../validations/orderSchemas';
+import type { createOrderSchema } from '../validations/orderSchemas.js';
 
 export async function listOrders(userId?: string) {
   if (!supabaseAdmin) return userId ? mockDb.orders.filter((order) => order.user_id === userId || order.user_id === 'demo-user') : mockDb.orders;
