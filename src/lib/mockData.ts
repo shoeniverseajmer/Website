@@ -1,4 +1,4 @@
-import type { Category, Order, Product, StoreSettings } from '../types';
+import type { Category, Order, Product, StoreSettings } from '../types/index.js';
 
 const image = (name: string) =>
   `https://images.unsplash.com/${name}?auto=format&fit=crop&w=1000&q=80`;
